@@ -8,6 +8,7 @@ import anthropic
 from tools.definitions import TOOL_DEFINITIONS
 from tools.handlers import DISPATCHER
 from agent.prompts import SYSTEM_PROMPT
+from ui.display import show_spinner
 
 load_dotenv()
 
@@ -16,20 +17,21 @@ MAX_TOKENS = 4096
 MAX_TURNS = 15
 
 
-def run_agent(query: str) -> str:
+def run_agent(query: str, on_tool_call=None) -> str:
     client = anthropic.Anthropic()
     messages = [{"role": "user", "content": query}]
     turn = 0
     response = None
 
     while turn < MAX_TURNS:
-        response = client.messages.create(
-            model=MODEL,
-            max_tokens=MAX_TOKENS,
-            system=SYSTEM_PROMPT,
-            tools=TOOL_DEFINITIONS,
-            messages=messages,
-        )
+        with show_spinner("Investigating..."):
+            response = client.messages.create(
+                model=MODEL,
+                max_tokens=MAX_TOKENS,
+                system=SYSTEM_PROMPT,
+                tools=TOOL_DEFINITIONS,
+                messages=messages,
+            )
 
         if response.stop_reason == "end_turn":
             return _extract_text(response)
@@ -43,7 +45,10 @@ def run_agent(query: str) -> str:
             for block in response.content:
                 if block.type == "tool_use":
                     result = DISPATCHER[block.name](**block.input)
-                    print(f"  [{block.name}] -> {_summarize(result)}")  # Phase 1 minimal output
+                    if on_tool_call:
+                        on_tool_call(block.name, block.input, result)
+                    else:
+                        print(f"  [{block.name}] -> {_summarize(result)}")  # Phase 1 fallback
                     tool_results.append({
                         "type": "tool_result",
                         "tool_use_id": block.id,
