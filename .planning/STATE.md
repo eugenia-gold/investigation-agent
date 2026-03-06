@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: planning
-stopped_at: Completed 01-agent-core 01-02-PLAN.md
-last_updated: "2026-03-06T13:00:52.369Z"
+stopped_at: Completed 01-agent-core 01-03-PLAN.md
+last_updated: "2026-03-06T13:04:40.289Z"
 last_activity: 2026-03-06 — Roadmap created, ready to begin Phase 1 planning
 progress:
   total_phases: 3
-  completed_phases: 0
+  completed_phases: 1
   total_plans: 3
-  completed_plans: 2
+  completed_plans: 3
   percent: 0
 ---
 
@@ -52,6 +52,7 @@ Progress: [░░░░░░░░░░] 0%
 *Updated after each plan completion*
 | Phase 01-agent-core P01 | 1 | 1 tasks | 2 files |
 | Phase 01-agent-core P02 | 3 | 2 tasks | 3 files |
+| Phase 01-agent-core P03 | 10 | 2 tasks | 3 files |
 
 ## Accumulated Context
 
@@ -65,6 +66,7 @@ Recent decisions affecting current work:
 - [Init]: Build order is bottom-up: data → tools → loop → UI → CLI → README
 - [Phase 01-agent-core]: Three-service scenario structure: degraded entry point + root-cause dependency + healthy bystander for genuine triage signal
 - [Phase 01-agent-core]: Handler functions accept but do not filter optional params — pre-curated scenario data makes filtering unnecessary
+- [Phase 01-agent-core]: run_agent returns _extract_text of response — always first TextBlock — simplest correct extraction
 
 ### Pending Todos
 
@@ -77,6 +79,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-06T13:00:52.367Z
-Stopped at: Completed 01-agent-core 01-02-PLAN.md
+Last session: 2026-03-06T13:04:40.287Z
+Stopped at: Completed 01-agent-core 01-03-PLAN.md
 Resume file: None

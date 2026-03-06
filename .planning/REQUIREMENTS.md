@@ -7,12 +7,12 @@
 
 ### Agent Loop
 
-- [ ] **LOOP-01**: Agent loop uses Claude Messages API tool-use natively (structured `tool_use` blocks, not string parsing)
-- [ ] **LOOP-02**: Loop branches on `stop_reason`: `tool_use` → execute tools and continue; `end_turn` → extract summary and exit
-- [ ] **LOOP-03**: Message history accumulates correctly across turns (all tool results in ONE user message per turn)
-- [ ] **LOOP-04**: Max iterations guard (15 rounds) prevents infinite loops
-- [ ] **LOOP-05**: Tool dispatcher registry maps tool names to handler functions
-- [ ] **LOOP-06**: System prompt instructs agent to investigate selectively (triage → drill-down), not call all tools exhaustively
+- [x] **LOOP-01**: Agent loop uses Claude Messages API tool-use natively (structured `tool_use` blocks, not string parsing)
+- [x] **LOOP-02**: Loop branches on `stop_reason`: `tool_use` → execute tools and continue; `end_turn` → extract summary and exit
+- [x] **LOOP-03**: Message history accumulates correctly across turns (all tool results in ONE user message per turn)
+- [x] **LOOP-04**: Max iterations guard (15 rounds) prevents infinite loops
+- [x] **LOOP-05**: Tool dispatcher registry maps tool names to handler functions
+- [x] **LOOP-06**: System prompt instructs agent to investigate selectively (triage → drill-down), not call all tools exhaustively
 
 ### Observability Tools
 
@@ -81,12 +81,12 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| LOOP-01 | Phase 1 | Pending |
-| LOOP-02 | Phase 1 | Pending |
-| LOOP-03 | Phase 1 | Pending |
-| LOOP-04 | Phase 1 | Pending |
-| LOOP-05 | Phase 1 | Pending |
-| LOOP-06 | Phase 1 | Pending |
+| LOOP-01 | Phase 1 | Complete |
+| LOOP-02 | Phase 1 | Complete |
+| LOOP-03 | Phase 1 | Complete |
+| LOOP-04 | Phase 1 | Complete |
+| LOOP-05 | Phase 1 | Complete |
+| LOOP-06 | Phase 1 | Complete |
 | TOOL-01 | Phase 1 | Complete |
 | TOOL-02 | Phase 1 | Complete |
 | TOOL-03 | Phase 1 | Complete |
