@@ -44,7 +44,7 @@
 ### CLI + README
 
 - [x] **CLI-01**: Entry point: `python investigate.py "Why is the checkout service slow?"`
-- [ ] **CLI-02**: README with "Why I Built This", "How It Works" (architecture description), "Quick Start", and "Product Learnings" sections
+- [x] **CLI-02**: README with "Why I Built This", "How It Works" (architecture description), "Quick Start", and "Product Learnings" sections
 - [x] **CLI-03**: `.env.example` with `ANTHROPIC_API_KEY=your-key-here`
 - [x] **CLI-04**: `requirements.txt` with pinned versions (anthropic==0.84.0, rich==14.3.3, click==8.3.1, python-dotenv)
 
@@ -106,7 +106,7 @@ Which phases cover which requirements. Updated during roadmap creation.
 | UX-04 | Phase 2 | Complete |
 | UX-05 | Phase 2 | Complete |
 | CLI-01 | Phase 2 | Complete |
-| CLI-02 | Phase 3 | Pending |
+| CLI-02 | Phase 3 | Complete |
 | CLI-03 | Phase 2 | Complete |
 | CLI-04 | Phase 2 | Complete |
 

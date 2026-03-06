@@ -14,7 +14,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Agent Core** - Scenario data, five observability tools, and working agent loop with correct Claude API mechanics (completed 2026-03-06)
 - [x] **Phase 2: Terminal UX and CLI** - Rich real-time output, structured summary panel, and click entry point (completed 2026-03-06)
-- [ ] **Phase 3: README and Product Artifacts** - Product Learnings, architecture mapping, and setup documentation
+- [x] **Phase 3: README and Product Artifacts** - Product Learnings, architecture mapping, and setup documentation (completed 2026-03-06)
 
 ## Phase Details
 
@@ -57,10 +57,10 @@ Plans:
 **Success Criteria** (what must be TRUE):
   1. The README contains "Why I Built This", "How It Works" with architecture mapping to Grafana Assistant components, "Quick Start", and "Product Learnings" sections
   2. The Product Learnings section reflects actual observed agent behavior — specific tool design decisions that mattered, unexpected agent choices, and UX tradeoffs discovered during the build
-**Plans**: TBD
+**Plans**: 1 plan
 
 Plans:
-- [ ] 03-01: README.md — all four sections, architecture diagram or mapping table, Product Learnings grounded in real build observations
+- [ ] 03-01-PLAN.md — README.md — all eight sections, Mermaid flow diagram, component-to-Grafana mapping table, Product Learnings grounded in real build decisions
 
 ## Progress
 
@@ -71,4 +71,4 @@ Phases execute in numeric order: 1 → 2 → 3
 |-------|----------------|--------|-----------|
 | 1. Agent Core | 3/3 | Complete   | 2026-03-06 |
 | 2. Terminal UX and CLI | 2/2 | Complete   | 2026-03-06 |
-| 3. README and Product Artifacts | 0/1 | Not started | - |
+| 3. README and Product Artifacts | 1/1 | Complete   | 2026-03-06 |

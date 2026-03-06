@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: Completed 02-terminal-ux-and-cli 02-02-PLAN.md
-last_updated: "2026-03-06T14:10:43.193Z"
+stopped_at: Completed 03-readme-and-product-artifacts 03-01-PLAN.md
+last_updated: "2026-03-06T14:41:28.912Z"
 last_activity: "2026-03-06 — Completed Phase 2 Plan 2: CLI entry point and summary renderer (pending human verify)"
 progress:
   total_phases: 3
-  completed_phases: 2
-  total_plans: 5
-  completed_plans: 5
+  completed_phases: 3
+  total_plans: 6
+  completed_plans: 6
   percent: 0
 ---
 
@@ -54,6 +54,7 @@ Progress: [░░░░░░░░░░] 0%
 | Phase 01-agent-core P02 | 3 | 2 tasks | 3 files |
 | Phase 01-agent-core P03 | 10 | 2 tasks | 3 files |
 | Phase 02-terminal-ux-and-cli P02 | 20 | 3 tasks | 4 files |
+| Phase 03 P01 | 5 | 1 tasks | 1 files |
 
 ## Accumulated Context
 
@@ -74,6 +75,7 @@ Recent decisions affecting current work:
 - [Phase 02-terminal-ux-and-cli]: Markdown(raw_text) inside Panel — prevents literal **text** rendering
 - [Phase 02-terminal-ux-and-cli]: load_dotenv() at top of investigate.py before agent imports — ensures API key available at instantiation
 - [Phase 02-terminal-ux-and-cli]: Markdown(raw_text) inside Panel prevents literal **text** rendering
+- [Phase 03-readme-and-product-artifacts]: Embedded ASCII terminal output block instead of screenshot placeholder
 
 ### Pending Todos
 
@@ -86,6 +88,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-06T14:10:43.191Z
-Stopped at: Completed 02-terminal-ux-and-cli 02-02-PLAN.md
+Last session: 2026-03-06T14:41:20.599Z
+Stopped at: Completed 03-readme-and-product-artifacts 03-01-PLAN.md
 Resume file: None
