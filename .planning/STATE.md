@@ -3,9 +3,9 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: planning
-stopped_at: Completed 01-agent-core 01-03-PLAN.md
-last_updated: "2026-03-06T13:34:45.296Z"
-last_activity: 2026-03-06 — Roadmap created, ready to begin Phase 1 planning
+stopped_at: Completed 02-terminal-ux-and-cli 02-01-PLAN.md
+last_updated: "2026-03-06T14:00:00.000Z"
+last_activity: 2026-03-06 — Completed Phase 2 Plan 1: Rich display layer and agent loop wiring
 progress:
   total_phases: 3
   completed_phases: 1
@@ -21,14 +21,14 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-06)
 
 **Core value:** A realistic AI agent loop that mirrors Grafana Assistant's investigation pattern — genuine multi-step triage decisions, not tool enumeration
-**Current focus:** Phase 1 — Agent Core
+**Current focus:** Phase 2 — Terminal UX and CLI
 
 ## Current Position
 
-Phase: 1 of 3 (Agent Core)
-Plan: 0 of 3 in current phase
-Status: Ready to plan
-Last activity: 2026-03-06 — Roadmap created, ready to begin Phase 1 planning
+Phase: 2 of 3 (Terminal UX and CLI)
+Plan: 1 of 2 in current phase
+Status: In progress
+Last activity: 2026-03-06 — Completed Phase 2 Plan 1: Rich display layer and agent loop wiring
 
 Progress: [░░░░░░░░░░] 0%
 
@@ -67,6 +67,9 @@ Recent decisions affecting current work:
 - [Phase 01-agent-core]: Three-service scenario structure: degraded entry point + root-cause dependency + healthy bystander for genuine triage signal
 - [Phase 01-agent-core]: Handler functions accept but do not filter optional params — pre-curated scenario data makes filtering unnecessary
 - [Phase 01-agent-core]: run_agent returns _extract_text of response — always first TextBlock — simplest correct extraction
+- [Phase 02-terminal-ux-and-cli]: Single Console instance at module level prevents spinner/print conflicts
+- [Phase 02-terminal-ux-and-cli]: on_tool_call=None default preserves Phase 1 CLI fallback without breaking changes
+- [Phase 02-terminal-ux-and-cli]: Only show_spinner imported into loop.py — no other Rich symbols to keep agent UI-free
 
 ### Pending Todos
 
@@ -79,6 +82,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-06T13:04:40.287Z
-Stopped at: Completed 01-agent-core 01-03-PLAN.md
+Last session: 2026-03-06T14:00:00.000Z
+Stopped at: Completed 02-terminal-ux-and-cli 02-01-PLAN.md
 Resume file: None

@@ -35,11 +35,11 @@
 
 ### Terminal UX
 
-- [ ] **UX-01**: Steps display in real-time as agent works (not buffered until end)
-- [ ] **UX-02**: Each step shows brief summary of tool call and key finding (not raw JSON)
-- [ ] **UX-03**: Color coding via `rich`: blue for tool calls, red/yellow for anomalous values, green for normal
+- [x] **UX-01**: Steps display in real-time as agent works (not buffered until end)
+- [x] **UX-02**: Each step shows brief summary of tool call and key finding (not raw JSON)
+- [x] **UX-03**: Color coding via `rich`: blue for tool calls, red/yellow for anomalous values, green for normal
 - [ ] **UX-04**: Final structured summary panel: Root Cause, Evidence, Impact, Recommended Actions
-- [ ] **UX-05**: Brief pause (0.5s) between steps for readability
+- [x] **UX-05**: Brief pause (0.5s) between steps for readability
 
 ### CLI + README
 
@@ -100,11 +100,11 @@ Which phases cover which requirements. Updated during roadmap creation.
 | DATA-05 | Phase 1 | Complete |
 | DATA-06 | Phase 1 | Complete |
 | DATA-07 | Phase 1 | Complete |
-| UX-01 | Phase 2 | Pending |
-| UX-02 | Phase 2 | Pending |
-| UX-03 | Phase 2 | Pending |
+| UX-01 | Phase 2 | Complete |
+| UX-02 | Phase 2 | Complete |
+| UX-03 | Phase 2 | Complete |
 | UX-04 | Phase 2 | Pending |
-| UX-05 | Phase 2 | Pending |
+| UX-05 | Phase 2 | Complete |
 | CLI-01 | Phase 2 | Pending |
 | CLI-02 | Phase 3 | Pending |
 | CLI-03 | Phase 2 | Pending |

@@ -70,5 +70,5 @@ Phases execute in numeric order: 1 → 2 → 3
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Agent Core | 3/3 | Complete   | 2026-03-06 |
-| 2. Terminal UX and CLI | 0/2 | Not started | - |
+| 2. Terminal UX and CLI | 1/2 | In Progress|  |
 | 3. README and Product Artifacts | 0/1 | Not started | - |
