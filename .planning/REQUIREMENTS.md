@@ -38,15 +38,15 @@
 - [x] **UX-01**: Steps display in real-time as agent works (not buffered until end)
 - [x] **UX-02**: Each step shows brief summary of tool call and key finding (not raw JSON)
 - [x] **UX-03**: Color coding via `rich`: blue for tool calls, red/yellow for anomalous values, green for normal
-- [ ] **UX-04**: Final structured summary panel: Root Cause, Evidence, Impact, Recommended Actions
+- [x] **UX-04**: Final structured summary panel: Root Cause, Evidence, Impact, Recommended Actions
 - [x] **UX-05**: Brief pause (0.5s) between steps for readability
 
 ### CLI + README
 
-- [ ] **CLI-01**: Entry point: `python investigate.py "Why is the checkout service slow?"`
+- [x] **CLI-01**: Entry point: `python investigate.py "Why is the checkout service slow?"`
 - [ ] **CLI-02**: README with "Why I Built This", "How It Works" (architecture description), "Quick Start", and "Product Learnings" sections
-- [ ] **CLI-03**: `.env.example` with `ANTHROPIC_API_KEY=your-key-here`
-- [ ] **CLI-04**: `requirements.txt` with pinned versions (anthropic==0.84.0, rich==14.3.3, click==8.3.1, python-dotenv)
+- [x] **CLI-03**: `.env.example` with `ANTHROPIC_API_KEY=your-key-here`
+- [x] **CLI-04**: `requirements.txt` with pinned versions (anthropic==0.84.0, rich==14.3.3, click==8.3.1, python-dotenv)
 
 ## v2 Requirements
 
@@ -103,12 +103,12 @@ Which phases cover which requirements. Updated during roadmap creation.
 | UX-01 | Phase 2 | Complete |
 | UX-02 | Phase 2 | Complete |
 | UX-03 | Phase 2 | Complete |
-| UX-04 | Phase 2 | Pending |
+| UX-04 | Phase 2 | Complete |
 | UX-05 | Phase 2 | Complete |
-| CLI-01 | Phase 2 | Pending |
+| CLI-01 | Phase 2 | Complete |
 | CLI-02 | Phase 3 | Pending |
-| CLI-03 | Phase 2 | Pending |
-| CLI-04 | Phase 2 | Pending |
+| CLI-03 | Phase 2 | Complete |
+| CLI-04 | Phase 2 | Complete |
 
 **Coverage:**
 - v1 requirements: 28 total

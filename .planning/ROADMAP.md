@@ -13,7 +13,7 @@ Build a realistic AI agent CLI in three tight phases: first get the core loop an
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Agent Core** - Scenario data, five observability tools, and working agent loop with correct Claude API mechanics (completed 2026-03-06)
-- [ ] **Phase 2: Terminal UX and CLI** - Rich real-time output, structured summary panel, and click entry point
+- [x] **Phase 2: Terminal UX and CLI** - Rich real-time output, structured summary panel, and click entry point (completed 2026-03-06)
 - [ ] **Phase 3: README and Product Artifacts** - Product Learnings, architecture mapping, and setup documentation
 
 ## Phase Details
@@ -70,5 +70,5 @@ Phases execute in numeric order: 1 → 2 → 3
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Agent Core | 3/3 | Complete   | 2026-03-06 |
-| 2. Terminal UX and CLI | 1/2 | In Progress|  |
+| 2. Terminal UX and CLI | 2/2 | Complete   | 2026-03-06 |
 | 3. README and Product Artifacts | 0/1 | Not started | - |
