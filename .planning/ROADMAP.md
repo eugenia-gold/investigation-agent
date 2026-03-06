@@ -44,11 +44,11 @@ Plans:
   2. Each step displays a human-readable summary of the tool call and key finding, not raw JSON
   3. The final output shows a structured panel with Root Cause, Evidence, Impact, and Recommended Actions sections
   4. `.env.example` and `requirements.txt` with pinned versions exist, and the project runs from a fresh clone with `pip install -r requirements.txt` + setting the API key
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
-- [ ] 02-01: Rich display layer (`ui/display.py`) — spinner between API calls, colored tool call panels with anomaly highlighting, 0.5s step pause
-- [ ] 02-02: Summary renderer (`ui/summary.py`) and click CLI entry point (`investigate.py`) — structured final panel, `.env.example`, `requirements.txt`
+- [ ] 02-01-PLAN.md — Rich display layer (`ui/display.py`) and agent/loop.py callback wiring — spinner, colored step output, on_tool_call hook
+- [ ] 02-02-PLAN.md — Summary renderer (`ui/summary.py`), Click CLI entry point (`investigate.py`), `.env.example`, `requirements.txt`
 
 ### Phase 3: README and Product Artifacts
 **Goal**: The project is self-contained and communicates product thinking clearly to a Grafana Labs hiring panel
